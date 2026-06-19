@@ -1,0 +1,77 @@
+site_name: Portfolio Web de Luis Nativi
+site_description: Documentación técnica del portfolio profesional de Luis Nativi Claude
+site_author: Luis Nativi Claude
+repo_name: Luisnativii/CVluisnativii
+repo_url: https://github.com/Luisnativii/CVluisnativii
+
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - content.tabs.link
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo claro
+
+nav:
+  - Inicio: index.md
+  - Proyecto:
+      - Introducción: introduccion.md
+      - Arquitectura: arquitectura.md
+  - Desarrollo:
+      - Instalación: instalacion.md
+      - Ejecución local: desarrollo.md
+      - Personalización: personalizacion.md
+  - Funcionalidades:
+      - Certificaciones: certificaciones.md
+  - Operaciones:
+      - Docker: docker.md
+      - Despliegue: despliegue.md
+      - Control de versiones: control-versiones.md
+  - Soporte:
+      - Solución de problemas: solucion-problemas.md
+      - Mejoras futuras: mejoras-futuras.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra_javascript:
+  - https://unpkg.com/mermaid@11/dist/mermaid.min.js
+
+copyright: Documentación académica del Taller 4 de Aplicaciones de Código Abierto
